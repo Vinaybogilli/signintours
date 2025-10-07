@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>International Honeymoon Packages | Signin Tours & Packages</title>
+  <link rel="icon" type="image/jpg" href="linkimage.jpg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-700">
+  <nav class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex-shrink-0">
+          <img src="RCMlogo.jpg" alt="Signin Logo" class="h-16 w-auto object-contain" />
+        </a>
+        <div class="hidden md:flex items-center space-x-10">
+          <a href="index.html" class="font-medium text-slate-600 hover:text-cyan-600">Home</a>
+          <a href="domestic.html" class="font-medium text-slate-600 hover:text-cyan-600">Domestic</a>
+          <a href="international.html" class="font-bold text-cyan-600">International</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-2xl text-slate-800 focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700">Home</a>
+        <a href="domestic.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700">Domestic</a>
+        <a href="international.html" class="block px-3 py-2 rounded-md text-base font-medium bg-cyan-50 text-cyan-700">International</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Bar Below Navbar -->
+  <section class="bg-gradient-to-r from-cyan-50 via-white to-amber-50 py-6 shadow-sm">
+    <div class="max-w-3xl mx-auto px-4">
+      <form id="package-search-form" autocomplete="off" class="relative flex items-center">
+        <input
+          type="text"
+          id="package-search"
+          placeholder="Search honeymoon packages, destinations, or features..."
+          class="w-full py-3 pl-12 pr-5 rounded-2xl border border-cyan-200 text-lg shadow focus:outline-none focus:ring-2 focus:ring-cyan-400 bg-white placeholder-slate-400 transition-all"
+        />
+        <span class="absolute left-4 text-cyan-500 text-xl">
+          <i class="fa-solid fa-search"></i>
+        </span>
+        <button
+          type="reset"
+          id="clear-search"
+          class="absolute right-2 text-slate-400 hover:text-cyan-600 bg-white rounded-full p-1 text-lg hidden"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <main>
+    <section id="honeymoon-packages" class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold bg-gradient-to-r from-cyan-600 to-amber-500 text-transparent bg-clip-text">International Honeymoon Packages</h2>
+          <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+            Celebrate love with our curated honeymoon escapes to the world's most romantic destinations.
+          </p>
+        </div>
+
+        <div id="package-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden group flex flex-col transform hover:-translate-y-2 transition-all duration-300 package-card">
+            <div class="relative overflow-hidden">
+              <img src="images/maldivies.jpg" alt="Maldives Honeymoon" class="h-64 w-full object-cover group-hover:scale-110 transition-transform duration-500 ease-in-out" />
+              <div class="absolute top-4 left-4 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full">Luxury Escape</div>
+              <div class="absolute bottom-4 right-4 bg-black/50 text-white text-sm font-semibold px-4 py-2 rounded-lg backdrop-blur-sm">
+                <i class="fa-solid fa-clock mr-2"></i>6 Nights / 7 Days
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="text-2xl font-bold text-slate-800">Maldives Romantic Retreat</h3>
+              <p class="text-slate-600 mt-2 flex-grow">
+                Experience pristine beaches, overwater villas, and candlelight dinners under the stars.
+              </p>
+              <div class="mt-6 pt-4 border-t border-slate-200">
+                <h4 class="text-sm font-semibold text-slate-500 mb-3">Package Includes</h4>
+                <div class="grid grid-cols-2 gap-2 text-slate-600 text-sm">
+                  <span class="flex items-center"><i class="fa-solid fa-plane text-cyan-500 w-5"></i> Flights</span>
+                  <span class="flex items-center"><i class="fa-solid fa-hotel text-cyan-500 w-5"></i> 5-Star Resort</span>
+                  <span class="flex items-center"><i class="fa-solid fa-wine-glass text-cyan-500 w-5"></i> Romantic Dinners</span>
+                  <span class="flex items-center"><i class="fa-solid fa-spa text-cyan-500 w-5"></i> Spa Treatments</span>
+                </div>
+              </div>
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <a href="maldives-honeymoon.html" class="w-full text-center bg-amber-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-amber-600">View Details</a>
+                <a href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Maldives%20Honeymoon%20package." target="_blank" class="w-full text-center bg-green-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-green-600 flex items-center justify-center">
+                  <i class="fab fa-whatsapp mr-2"></i> Enquire
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden group flex flex-col transform hover:-translate-y-2 transition-all duration-300 package-card">
+            <div class="relative overflow-hidden">
+              <img src="images/paris.jpg" alt="Paris Honeymoon" class="h-64 w-full object-cover group-hover:scale-110 transition-transform duration-500 ease-in-out" />
+              <div class="absolute top-4 left-4 bg-cyan-500 text-white text-xs font-bold px-3 py-1 rounded-full">Romantic Classic</div>
+              <div class="absolute bottom-4 right-4 bg-black/50 text-white text-sm font-semibold px-4 py-2 rounded-lg backdrop-blur-sm">
+                <i class="fa-solid fa-clock mr-2"></i>5 Nights / 6 Days
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="text-2xl font-bold text-slate-800">Paris Romantic Escape</h3>
+              <p class="text-slate-600 mt-2 flex-grow">
+                Enjoy scenic Seine cruises, world-class dining, and enchanting city strolls.
+              </p>
+              <div class="mt-6 pt-4 border-t border-slate-200">
+                <h4 class="text-sm font-semibold text-slate-500 mb-3">Package Includes</h4>
+                <div class="grid grid-cols-2 gap-2 text-slate-600 text-sm">
+                  <span class="flex items-center"><i class="fa-solid fa-plane text-cyan-500 w-5"></i> Flights</span>
+                  <span class="flex items-center"><i class="fa-solid fa-hotel text-cyan-500 w-5"></i> 4-Star Hotel</span>
+                  <span class="flex items-center"><i class="fa-solid fa-utensils text-cyan-500 w-5"></i> Gourmet Meals</span>
+                  <span class="flex items-center"><i class="fa-solid fa-landmark text-cyan-500 w-5"></i> Sightseeing Tours</span>
+                </div>
+              </div>
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <a href="paris-honeymoon.html" class="w-full text-center bg-amber-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-amber-600">View Details</a>
+                <a href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Paris%20Honeymoon%20package." target="_blank" class="w-full text-center bg-green-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-green-600 flex items-center justify-center">
+                  <i class="fab fa-whatsapp mr-2"></i> Enquire
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden group flex flex-col transform hover:-translate-y-2 transition-all duration-300 package-card">
+            <div class="relative overflow-hidden">
+              <img src="images/italy.jpg" alt="Italy Honeymoon" class="h-64 w-full object-cover group-hover:scale-110 transition-transform duration-500 ease-in-out" />
+              <div class="absolute top-4 left-4 bg-cyan-500 text-white text-xs font-bold px-3 py-1 rounded-full">Romantic Getaway</div>
+              <div class="absolute bottom-4 right-4 bg-black/50 text-white text-sm font-semibold px-4 py-2 rounded-lg backdrop-blur-sm">
+                <i class="fa-solid fa-clock mr-2"></i>7 Nights / 8 Days
+              </div>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="text-2xl font-bold text-slate-800">Italy Romantic Escape</h3>
+              <p class="text-slate-600 mt-2 flex-grow">
+                Experience Tuscany wine tours, Venetian gondola rides, and historic landmarks.
+              </p>
+              <div class="mt-6 pt-4 border-t border-slate-200">
+                <h4 class="text-sm font-semibold text-slate-500 mb-3">Package Includes</h4>
+                <div class="grid grid-cols-2 gap-2 text-slate-600 text-sm">
+                  <span class="flex items-center"><i class="fa-solid fa-plane text-cyan-500 w-5"></i> Flights</span>
+                  <span class="flex items-center"><i class="fa-solid fa-hotel text-cyan-500 w-5"></i> 4-Star Hotels</span>
+                  <span class="flex items-center"><i class="fa-solid fa-wine-glass text-cyan-500 w-5"></i> Wine Tastings</span>
+                  <span class="flex items-center"><i class="fa-solid fa-landmark text-cyan-500 w-5"></i> Tours</span>
+                </div>
+              </div>
+              <div class="mt-6 grid grid-cols-2 gap-3">
+                <a href="" class="w-full text-center bg-amber-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-amber-600">View Details</a>
+                <a href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Italy%20Honeymoon%20package." target="_blank" class="w-full text-center bg-green-500 text-white font-semibold py-3 px-2 rounded-lg hover:bg-green-600 flex items-center justify-center">
+                  <i class="fab fa-whatsapp mr-2"></i> Enquire
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-800 text-slate-300">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16 grid gap-12 md:grid-cols-12">
+      <div class="md:col-span-4">
+        <img src="RCMlogo.jpg" alt="Signin Logo" class="h-16 mb-4 bg-white rounded-md p-1" />
+        <p class="text-slate-400">
+          Crafting memorable journeys and seamless travel experiences for adventurers worldwide.
+        </p>
+        <div class="flex space-x-4 mt-6">
+          <a href="#" class="text-slate-400 hover:text-cyan-400"><i class="fab fa-facebook text-2xl"></i></a>
+          <a href="#" class="text-slate-400 hover:text-cyan-400"><i class="fab fa-instagram text-2xl"></i></a>
+          <a href="https://wa.me/918886660608" class="text-slate-400 hover:text-cyan-400"><i class="fab fa-whatsapp text-2xl"></i></a>
+        </div>
+      </div>
+      <div class="md:col-span-2">
+        <h3 class="text-lg font-semibold text-white mb-4">Our Branches</h3>
+        <ul class="space-y-2 text-slate-400 text-sm">
+          <li>Tirupati</li>
+          <li>Visakhapatnam</li>
+          <li>Hyderabad</li>
+          <li>Dubai</li>
+          <li>Bengaluru</li>
+          <li>Rajahmundry</li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h3 class="text-lg font-semibold text-white mb-4">Our Websites</h3>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li><a href="https://signin.in" target="_blank" class="hover:text-cyan-400">signin.in</a></li>
+          <li><a href="https://signinrcm.com" target="_blank" class="hover:text-cyan-400">signinrcm.com</a></li>
+          <li><a href="https://signingroup.in" target="_blank" class="hover:text-cyan-400">signingroup.in</a></li>
+          <li><a href="https://vedhikexports.com" target="_blank" class="hover:text-cyan-400">vedhikexports.com</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h3 class="text-lg font-semibold text-white mb-4">Contact Us</h3>
+        <ul class="space-y-3 text-sm text-slate-400">
+          <li class="flex items-start">
+            <a href="https://maps.app.goo.gl/q3PLTP8kcFpwfTjs6" class="flex items-start space-x-3 text-current hover:text-amber-500">
+              <i class="fas fa-map-marker-alt text-amber-400 mt-1"></i>
+              <span>SIGNIN TRAVELS PVT LTD, Tirupati, Andhra Pradesh, India</span>
+            </a>
+          </li>
+          <li class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-amber-400"></i>
+            <a href="mailto:sales@signin.in" class="hover:text-cyan-400">sales@signin.in</a>
+          </li>
+          <li class="flex items-center space-x-3">
+            <i class="fas fa-phone text-amber-400"></i>
+            <a href="tel:+918886660608" class="hover:text-cyan-400">+91 8886660608</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-slate-900 py-4">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center text-sm text-slate-500">
+        © <span id="year"></span> All Rights Reserved | Designed & Developed by
+        <span class="text-amber-500 font-semibold">Signin Tec</span>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/918886660608"
+    target="_blank"
+    class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transform hover:scale-110 transition-all duration-300 z-40"
+  >
+    <i class="fab fa-whatsapp text-2xl"></i>
+  </a>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Search filter logic
+    const searchInput = document.getElementById('package-search');
+    const clearButton = document.getElementById('clear-search');
+    const cards = [...document.querySelectorAll('.package-card')];
+
+    function filterPackages() {
+      const value = searchInput.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const cardText = card.innerText.toLowerCase();
+        card.style.display = cardText.includes(value) ? '' : 'none';
+      });
+      clearButton.classList.toggle('hidden', !searchInput.value);
+    }
+
+    searchInput.addEventListener('input', filterPackages);
+    clearButton.addEventListener('click', () => {
+      searchInput.value = '';
+      filterPackages();
+      searchInput.focus();
+    });
+
+    searchInput.addEventListener('focus', () => {
+      searchInput.parentElement.classList.add('ring-2', 'ring-cyan-400');
+    });
+
+    searchInput.addEventListener('blur', () => {
+      searchInput.parentElement.classList.remove('ring-2', 'ring-cyan-400');
+    });
+  </script>
+</body>
+</html>

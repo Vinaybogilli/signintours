@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dubai Packages | Signin Tours & Packages</title>
+  <link rel="icon" type="image/jpg" href="linkimage.jpg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Scrollbar styling */
+    .scrollbar-thin {
+      scrollbar-width: thin;
+    }
+    .scrollbar-thumb-amber-400::-webkit-scrollbar {
+      height: 8px;
+    }
+    .scrollbar-thumb-amber-400::-webkit-scrollbar-thumb {
+      background-color: #f59e0b; /* amber-400 */
+      border-radius: 9999px;
+    }
+    /* Animate fadeInDown */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fadeInDown {
+      animation: fadeInDown 0.8s ease forwards;
+    }
+    /* Button active style */
+    .filter-btn.active {
+      box-shadow: 0 4px 14px 0 rgb(255 196 0 / 0.7);
+    }
+    /* Fixed card size */
+    .package-card {
+      width: 320px; /* fixed width */
+      height: 520px; /* fixed height for equal card sizes */
+    }
+    /* VS Code blue */
+    :root {
+      --vscode-blue: #0066bf;
+      --amber: #f59e0b;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-700">
+
+  <!-- Navbar same as before -->
+  <nav
+    class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300"
+  >
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex-shrink-0">
+          <img
+            src="RCMlogo.jpg"
+            alt="Signin Logo"
+            class="h-16 w-auto object-contain"
+          />
+        </a>
+        <div class="hidden md:flex items-center space-x-10">
+          <a
+            href="index.html"
+            class="font-medium text-slate-600 hover:text-[var(--vscode-blue)]"
+            >Home</a
+          >
+          <a
+            href="domestic.html"
+            class="font-medium text-slate-600 hover:text-[var(--vscode-blue)]"
+            >Domestic</a
+          >
+          <a href="international.html" class="font-bold text-[var(--vscode-blue)]"
+            >International</a
+          >
+        </div>
+        <button
+          id="menu-btn"
+          class="md:hidden text-2xl text-slate-800 focus:outline-none"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a
+          href="index.html"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-[var(--vscode-blue)] hover:text-white"
+          >Home</a
+        >
+        <a
+          href="domestic.html"
+          class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-[var(--vscode-blue)] hover:text-white"
+          >Domestic</a
+        >
+        <a
+          href="international.html"
+          class="block px-3 py-2 rounded-md text-base font-medium bg-[var(--vscode-blue)] text-white"
+          >International</a
+        >
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Intro Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-5xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-bold text-slate-800">
+          Experience the Best of Dubai
+        </h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
+          A city of superlatives, where unforgettable moments await at every
+          turn.
+        </p>
+        <div
+          class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 justify-center"
+        >
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center h-16 w-16 rounded-full bg-[var(--amber)] bg-opacity-20 text-[var(--amber)] text-3xl mb-4"
+            >
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800">Iconic Skyscrapers</h3>
+          </div>
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center h-16 w-16 rounded-full bg-[var(--amber)] bg-opacity-20 text-[var(--amber)] text-3xl mb-4"
+            >
+              <i class="fa-solid fa-jeep"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800">Thrilling Safaris</h3>
+          </div>
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center h-16 w-16 rounded-full bg-[var(--amber)] bg-opacity-20 text-[var(--amber)] text-3xl mb-4"
+            >
+              <i class="fa-solid fa-gem"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800">Luxury Shopping</h3>
+          </div>
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center h-16 w-16 rounded-full bg-[var(--amber)] bg-opacity-20 text-[var(--amber)] text-3xl mb-4"
+            >
+              <i class="fa-solid fa-martini-glass-citrus"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800">Vibrant Nightlife</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter & Packages Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-4xl font-bold text-center mb-8 bg-gradient-to-r from-[var(--vscode-blue)] to-[var(--amber)] text-transparent bg-clip-text"
+        >
+          Explore Dubai Packages
+        </h2>
+
+        <!-- Filter Tabs -->
+        <div class="flex justify-center space-x-6 mb-12">
+          <button
+            class="filter-btn active font-semibold px-4 py-2 rounded-full bg-[var(--amber)] text-white hover:bg-orange-600"
+            data-filter="all"
+          >
+            All
+          </button>
+          <button
+            class="filter-btn font-semibold px-4 py-2 rounded-full bg-[var(--vscode-blue)] text-white hover:bg-blue-700"
+            data-filter="family"
+          >
+            Family
+          </button>
+          <button
+            class="filter-btn font-semibold px-4 py-2 rounded-full bg-[var(--vscode-blue)] text-white hover:bg-blue-700"
+            data-filter="luxury"
+          >
+            Luxury
+          </button>
+          <button
+            class="filter-btn font-semibold px-4 py-2 rounded-full bg-[var(--amber)] text-white hover:bg-orange-600"
+            data-filter="adventure"
+          >
+            Adventure
+          </button>
+        </div>
+
+        <!-- Masonry Grid -->
+        <div
+          id="package-grid"
+          class="flex flex-wrap justify-center gap-6"
+        >
+          <!-- Family Package Card -->
+          <div
+            class="package-card rounded-3xl shadow-lg overflow-hidden relative group bg-white flex-shrink-0"
+            data-category="family"
+          >
+            <img
+              src="images/dubaiFamily.jpg"
+              alt="Dubai Family Adventure"
+              class="w-full object-cover rounded-t-3xl h-56 group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6 rounded-b-3xl flex flex-col justify-between h-[234px]">
+              <div>
+                <div
+                  class="inline-block bg-[var(--vscode-blue)] text-white text-xs px-3 py-1 rounded-full font-semibold mb-3 uppercase"
+                >
+                  Family Fun
+                </div>
+                <h3 class="text-2xl font-bold text-slate-800 mb-2">
+                  Dubai Family Adventure
+                </h3>
+                <p class="text-slate-600 mb-4">
+                  Theme parks, aquariums, and desert safaris — perfect for the whole
+                  family.
+                </p>
+              </div>
+              <!-- Icons Section -->
+              <div class="flex space-x-6 text-slate-600 mb-6">
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-plane"></i>
+                  <span>Flights</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-hotel"></i>
+                  <span>4-Star Hotels</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-utensils"></i>
+                  <span>Food Included</span>
+                </div>
+              </div>
+
+              <!-- Buttons -->
+              <div class="flex space-x-4">
+                <a
+                  href="brochures/dubai-family.pdf"
+                  target="_blank"
+                  class="flex-1 bg-[var(--amber)] text-white py-3 rounded-lg text-center font-semibold hover:bg-orange-600 transition"
+                  >View Details</a
+                >
+                <a
+                  href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Dubai%20Family%20Adventure%20package."
+                  target="_blank"
+                  class="flex-1 bg-[var(--vscode-blue)] text-white py-3 rounded-lg text-center font-semibold hover:bg-blue-700 transition flex items-center justify-center space-x-2"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>Contact</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Luxury Package Card -->
+          <div
+            class="package-card rounded-3xl shadow-lg overflow-hidden relative group bg-white flex-shrink-0"
+            data-category="luxury"
+          >
+            <img
+              src="images/dubaiLuxury.jpg"
+              alt="Luxury Dubai Escape"
+              class="w-full object-cover rounded-t-3xl h-56 group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6 rounded-b-3xl flex flex-col justify-between h-[234px]">
+              <div>
+                <div
+                  class="inline-block bg-[var(--vscode-blue)] text-white text-xs px-3 py-1 rounded-full font-semibold mb-3 uppercase"
+                >
+                  Luxury
+                </div>
+                <h3 class="text-2xl font-bold text-slate-800 mb-2">
+                  Luxury Dubai Escape
+                </h3>
+                <p class="text-slate-600 mb-4">
+                  Exclusive hotels, private tours, and world-class dining experiences.
+                </p>
+              </div>
+              <!-- Icons Section -->
+              <div class="flex space-x-6 text-slate-600 mb-6">
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-plane"></i>
+                  <span>Flights</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-star"></i>
+                  <span>5-Star Hotels</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-utensils"></i>
+                  <span>Fine Dining</span>
+                </div>
+              </div>
+
+              <!-- Buttons -->
+              <div class="flex space-x-4">
+                <a
+                  href="brochures/dubai-luxury.pdf"
+                  target="_blank"
+                  class="flex-1 bg-[var(--amber)] text-white py-3 rounded-lg text-center font-semibold hover:bg-orange-600 transition"
+                  >View Details</a
+                >
+                <a
+                  href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Luxury%20Dubai%20Escape%20package."
+                  target="_blank"
+                  class="flex-1 bg-[var(--vscode-blue)] text-white py-3 rounded-lg text-center font-semibold hover:bg-blue-700 transition flex items-center justify-center space-x-2"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>Contact</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Adventure Package Card -->
+          <div
+            class="package-card rounded-3xl shadow-lg overflow-hidden relative group bg-white flex-shrink-0"
+            data-category="adventure"
+          >
+            <img
+              src="images/dubaiAdventure.jpg"
+              alt="Dubai Desert Safari"
+              class="w-full object-cover rounded-t-3xl h-56 group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="p-6 rounded-b-3xl flex flex-col justify-between h-[234px]">
+              <div>
+                <div
+                  class="inline-block bg-[var(--amber)] text-white text-xs px-3 py-1 rounded-full font-semibold mb-3 uppercase"
+                >
+                  Adventure
+                </div>
+                <h3 class="text-2xl font-bold text-slate-800 mb-2">
+                  Dubai Desert Safari
+                </h3>
+                <p class="text-slate-600 mb-4">
+                  Experience thrilling dune bashing, camel rides, and authentic desert camping.
+                </p>
+              </div>
+              <!-- Icons Section -->
+              <div class="flex space-x-6 text-slate-600 mb-6">
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-plane"></i>
+                  <span>Flights</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-hotel"></i>
+                  <span>4-Star Hotels</span>
+                </div>
+                <div class="flex items-center space-x-2 text-[var(--amber)]">
+                  <i class="fa-solid fa-utensils"></i>
+                  <span>Food Included</span>
+                </div>
+              </div>
+
+              <!-- Buttons -->
+              <div class="flex space-x-4">
+                <a
+                  href="brochures/dubai-adventure.pdf"
+                  target="_blank"
+                  class="flex-1 bg-[var(--amber)] text-white py-3 rounded-lg text-center font-semibold hover:bg-orange-600 transition"
+                  >View Details</a
+                >
+                <a
+                  href="https://wa.me/918886660608?text=I'm%20interested%20in%20the%20Dubai%20Desert%20Safari%20package."
+                  target="_blank"
+                  class="flex-1 bg-[var(--vscode-blue)] text-white py-3 rounded-lg text-center font-semibold hover:bg-blue-700 transition flex items-center justify-center space-x-2"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>Contact</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer same as previous with brand colors -->
+  <footer class="bg-slate-800 text-slate-300">
+    <div
+      class="max-w-7xl mx-auto px-6 lg:px-8 py-16 grid gap-12 md:grid-cols-12"
+    >
+      <div class="md:col-span-4">
+        <img
+          src="RCMlogo.jpg"
+          alt="Signin Logo"
+          class="h-16 mb-4 bg-white rounded-md p-1"
+        />
+        <p class="text-slate-400">
+          Crafting memorable journeys and seamless travel experiences for
+          adventurers worldwide.
+        </p>
+        <div class="flex space-x-4 mt-6">
+          <a
+            href="#"
+            class="text-slate-400 hover:text-[var(--vscode-blue)]"
+            ><i class="fab fa-facebook text-2xl"></i
+          ></a>
+          <a
+            href="#"
+            class="text-slate-400 hover:text-[var(--vscode-blue)]"
+            ><i class="fab fa-instagram text-2xl"></i
+          ></a>
+          <a
+            href="https://wa.me/918886660608"
+            class="text-slate-400 hover:text-[var(--vscode-blue)]"
+            ><i class="fab fa-whatsapp text-2xl"></i
+          ></a>
+        </div>
+      </div>
+      <div class="md:col-span-2">
+        <h3 class="text-lg font-semibold text-white mb-4">Our Branches</h3>
+        <ul class="space-y-2 text-slate-400 text-sm">
+          <li>Tirupati</li>
+          <li>Visakhapatnam</li>
+          <li>Hyderabad</li>
+          <li>Dubai</li>
+          <li>Bengaluru</li>
+          <li>Rajahmundry</li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h3 class="text-lg font-semibold text-white mb-4">Our Websites</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a
+              href="https://signin.in"
+              target="_blank"
+              class="hover:text-[var(--vscode-blue)]"
+              >signin.in</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://signinrcm.com"
+              target="_blank"
+              class="hover:text-[var(--vscode-blue)]"
+              >signinrcm.com</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h3 class="text-lg font-semibold text-white mb-4">Contact Us</h3>
+        <ul class="space-y-3 text-sm">
+          <li class="flex items-start">
+            <a
+              href="#"
+              class="flex items-start space-x-3 text-current hover:text-[var(--amber)]"
+              ><i class="fas fa-map-marker-alt text-[var(--amber)] mt-1"></i
+              ><span> SIGNIN TRAVELS, Tirupati, AP</span></a
+            >
+          </li>
+          <li class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-[var(--amber)]"></i>
+            <a href="mailto:sales@signin.in" class="hover:text-[var(--vscode-blue)]"
+              >sales@signin.in</a
+            >
+          </li>
+          <li class="flex items-center space-x-3">
+            <i class="fas fa-phone text-[var(--amber)]"></i>
+            <a href="tel:+918886660608" class="hover:text-[var(--vscode-blue)]"
+              >+91 8886660608</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bg-slate-900 py-4">
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-8 text-center text-sm text-slate-500"
+      >
+        © <span id="year">2025</span> All Rights Reserved | Designed & Developed by
+        <span class="text-[var(--amber)] font-semibold">Signin Tec</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/918886660608"
+    target="_blank"
+    class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transform hover:scale-110 transition-all duration-300 z-40"
+    ><i class="fab fa-whatsapp text-2xl"></i
+  ></a>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Filter packages by category
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach((b) => {
+          b.classList.remove('active', 'bg-[var(--amber)]');
+        });
+        btn.classList.add('active', 'bg-[var(--amber)]');
+
+        document.querySelectorAll('#package-grid .package-card').forEach((card) => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

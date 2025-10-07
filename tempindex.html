@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signin Tours & Packages | Your Adventure Awaits</title>
+  <link rel="icon" type="image/jpg" href="linkimage.jpg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc; /* slate-50 */
+    }
+    h1,h2,h3,h4,h5,h6 {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-700">
+  <nav class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+    <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex-shrink-0">
+          <img src="RCMlogo.jpg" alt="Signin Logo" class="h-16 w-auto object-contain" />
+        </a>
+        <div class="hidden md:flex items-center space-x-10">
+          <a href="index.html" class="font-medium text-slate-600 hover:text-[#0891b2] transition-colors duration-300">Home</a>
+          <a href="domestic.html" class="font-medium text-slate-600 hover:text-[#0891b2] transition-colors duration-300">Domestic</a>
+          <a href="international.html" class="font-medium text-slate-600 hover:text-[#0891b2] transition-colors duration-300">International</a>
+        </div>
+        <button id="menu-btn" class="md:hidden text-2xl text-slate-800 focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+        <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700">Home</a>
+        <a href="domestic.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700">Domestic</a>
+        <a href="international.html" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-cyan-50 hover:text-cyan-700">International</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="relative w-full h-screen overflow-hidden">
+    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover brightness-75">
+      <source src="videos/landing-bg.mp4" type="video/mp4" />
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70"></div>
+    <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-6 max-w-4xl mx-auto">
+      <h1 class="text-white text-5xl md:text-7xl font-extrabold drop-shadow-lg leading-tight">
+        Explore Unforgettable Journeys
+      </h1>
+      <p class="mt-6 text-slate-200 text-xl md:text-2xl max-w-3xl">
+        Your next great adventure starts here. Discover breathtaking destinations with our expertly crafted tour packages.
+      </p>
+      <div class="mt-12 flex flex-col sm:flex-row gap-6 w-full justify-center">
+        <a href="domestic.html" class="bg-cyan-600 hover:bg-cyan-700 text-white px-10 py-4 rounded-full font-semibold shadow-lg transition-transform transform hover:scale-105 flex items-center justify-center gap-3">
+          <i class="fas fa-mountain-sun text-xl"></i> Domestic Tours
+        </a>
+        <a href="international.html" class="bg-amber-500 hover:bg-amber-600 text-white px-10 py-4 rounded-full font-semibold shadow-lg transition-transform transform hover:scale-105 flex items-center justify-center gap-3">
+          <i class="fas fa-globe-americas text-xl"></i> International Tours
+        </a>
+      </div>
+    </div>
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <a href="#search-section" aria-label="Scroll down">
+        <svg class="w-10 h-10 text-white opacity-75 hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M12 5v14M19 12l-7 7-7-7"></path>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <section id="search-section" class="bg-gradient-to-r from-cyan-50 via-white to-amber-50 py-10 shadow-md">
+    <div class="max-w-4xl mx-auto px-4">
+      <form id="home-search-form" autocomplete="off" class="relative flex items-center">
+        <input
+          type="search"
+          id="home-search"
+          name="search"
+          placeholder="Search tours, destinations, or features..."
+          class="w-full py-4 pl-14 pr-5 rounded-full border border-cyan-200 text-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-cyan-400 placeholder-slate-400 transition"
+        />
+        <span class="absolute left-4 text-cyan-500 text-2xl pointer-events-none">
+          <i class="fa-solid fa-search"></i>
+        </span>
+        <button
+          type="reset"
+          id="home-clear-search"
+          class="absolute right-4 p-2 rounded-full text-lg bg-white text-cyan-400 hover:text-cyan-600 hidden focus:outline-none"
+          aria-label="Clear search"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section class="relative py-24 bg-white overflow-hidden reveal" id="trending-packages">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+      <h1 class="text-5xl font-extrabold tracking-wide text-amber-600 drop-shadow-md animate-fadeInDown">
+        Trending & Hot Selling Packages
+      </h1>
+      <p class="text-lg text-amber-800 mt-4 mb-12 max-w-3xl mx-auto">
+        Discover the most loved and chart-topping travel deals curated just for you.
+      </p>
+
+      <div class="flex space-x-6 overflow-x-auto pb-6 snap-x snap-mandatory scrollbar-thin scrollbar-thumb-amber-400">
+        <!-- Egypt Card -->
+        <div class="snap-start bg-white rounded-3xl shadow-2xl w-80 flex-shrink-0 group cursor-pointer transform hover:scale-105 transition duration-500 relative">
+          <div class="relative overflow-hidden rounded-t-3xl">
+            <img src="images/egypt.jpg" alt="Mystical Egypt" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-amber-500 px-3 py-1 rounded-full font-bold text-sm text-white animate-pulse flex items-center">
+              <svg class="w-4 h-4 mr-1 fill-current" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.49 6.91l6.564-.955L10 0l2.946 5.955 6.564.955-4.755 4.635 1.123 6.545z"/></svg>
+              Hot Selling
+            </span>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-2xl font-bold text-amber-700 group-hover:text-amber-900 transition-colors">Mystical Egypt</h3>
+            <p class="text-amber-600 flex-grow">Explore ancient pyramids, sail the Nile, and experience rich culture.</p>
+            <a href="#" class="mt-auto bg-gradient-to-r from-amber-500 to-orange-500 text-white font-semibold py-3 rounded-full text-center shadow-lg hover:brightness-110 transition duration-300">Explore</a>
+          </div>
+        </div>
+        <!-- Kerala Card -->
+        <div class="snap-start bg-white rounded-3xl shadow-2xl w-80 flex-shrink-0 group cursor-pointer transform hover:scale-105 transition duration-500 relative">
+          <div class="relative overflow-hidden rounded-t-3xl">
+            <img src="images/kerala.png" alt="Kerala Backwaters" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-teal-600 px-3 py-1 rounded-full font-bold text-sm text-white animate-bounce flex items-center">
+              <svg class="w-4 h-4 mr-1 fill-current" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10"/></svg>
+              Trending
+            </span>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-2xl font-bold text-teal-700 group-hover:text-teal-900 transition-colors">Kerala Backwaters</h3>
+            <p class="text-teal-600 flex-grow">Glide through tranquil waterways and relax on a luxury houseboat.</p>
+            <a href="" class="mt-auto bg-gradient-to-r from-teal-500 to-amber-400 text-white font-semibold py-3 rounded-full text-center shadow-lg hover:brightness-110 transition duration-300">Explore</a>
+          </div>
+        </div>
+        <!-- Australia Card -->
+        <div class="snap-start bg-white rounded-3xl shadow-2xl w-80 flex-shrink-0 group cursor-pointer transform hover:scale-105 transition duration-500 relative">
+          <div class="relative overflow-hidden rounded-t-3xl">
+            <img src="images/australia.png" alt="Australian Adventure" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-orange-500 px-3 py-1 rounded-full font-bold text-sm text-white animate-bounce flex items-center">
+              <svg class="w-4 h-4 mr-1 fill-current" viewBox="0 0 20 20"><rect width="20" height="20" rx="10"/></svg>
+              Classic
+            </span>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-2xl font-bold text-orange-700 group-hover:text-orange-900 transition-colors">Australian Adventure</h3>
+            <p class="text-orange-600 flex-grow">See the Outback, Great Barrier Reef, and vibrant cities in one trip.</p>
+            <a href="australia.html" class="mt-auto bg-gradient-to-r from-orange-500 to-amber-600 text-white font-semibold py-3 rounded-full text-center shadow-lg hover:brightness-110 transition duration-300">Explore</a>
+          </div>
+        </div>
+        <!-- Europe Card -->
+        <div class="snap-start bg-white rounded-3xl shadow-2xl w-80 flex-shrink-0 group cursor-pointer transform hover:scale-105 transition duration-500 relative">
+          <div class="relative overflow-hidden rounded-t-3xl">
+            <img src="images/europe.jpg" alt="Enchanting Europe" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500" />
+            <span class="absolute top-4 left-4 bg-indigo-600 px-3 py-1 rounded-full font-bold text-sm text-white animate-bounce flex items-center">
+              <svg class="w-4 h-4 mr-1 fill-current" viewBox="0 0 20 20"><ellipse cx="10" cy="10" rx="8" ry="5"/></svg>
+              Bestseller
+            </span>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-2xl font-bold text-indigo-700 group-hover:text-indigo-900 transition-colors">Enchanting Europe</h3>
+            <p class="text-indigo-600 flex-grow">Tour Paris, Rome, Swiss Alps, and more—all in one unforgettable journey.</p>
+            <a href="#" class="mt-auto bg-gradient-to-r from-indigo-500 to-amber-400 text-white font-semibold py-3 rounded-full text-center shadow-lg hover:brightness-110 transition duration-300">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional page sections as per your original code (Our Promise, Testimonials, Deals, Gallery, CTA, Footer) -->
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Search bar clear button toggle
+    const homeSearchInput = document.getElementById('home-search');
+    const homeClearBtn = document.getElementById('home-clear-search');
+
+    homeSearchInput.addEventListener('input', () => {
+      homeClearBtn.style.display = homeSearchInput.value.length ? 'block' : 'none';
+    });
+
+    homeClearBtn.addEventListener('click', () => {
+      homeSearchInput.value = '';
+      homeClearBtn.style.display = 'none';
+      homeSearchInput.focus();
+    });
+
+    // Scroll Reveal Animations (if needed)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealOnScroll = () => {
+      const windowHeight = window.innerHeight;
+      revealElements.forEach(el => {
+        const elementTop = el.getBoundingClientRect().top;
+        if (elementTop < windowHeight - 100) {
+          el.classList.add('visible');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); // initial call
+  </script>
+</body>
+</html>
